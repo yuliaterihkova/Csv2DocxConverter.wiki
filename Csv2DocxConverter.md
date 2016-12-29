@@ -1,3 +1,10 @@
+<style>
+ul.inheritance li {
+    display: inline;
+    list-style: none;
+}
+</style>
+
 <div class="contentContainer">
 <ul class="inheritance">
 <li>java.lang.Object</li>
