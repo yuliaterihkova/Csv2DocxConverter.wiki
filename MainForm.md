@@ -4,8 +4,6 @@
 <dt>All Implemented Interfaces:</dt>
 <dd>java.awt.image.ImageObserver, java.awt.MenuContainer, java.io.Serializable, javax.accessibility.Accessible, javax.swing.RootPaneContainer, javax.swing.WindowConstants</dd>
 </dl>
-<hr>
-<br>
 <pre>public class <span class="typeNameLabel">MainForm</span>
 extends javax.swing.JFrame</pre>
 <div class="block">Class encapsulating Main form generation and event handling logic</div>
