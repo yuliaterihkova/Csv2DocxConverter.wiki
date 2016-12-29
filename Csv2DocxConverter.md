@@ -33,23 +33,14 @@ extends java.lang.Object</pre>
 <div class="details">
 <ul class="blockList">
 <li class="blockList">
-<!-- ========= CONSTRUCTOR DETAIL ======== -->
-<ul class="blockList">
 <li class="blockList"><a name="constructor.detail">
 <!--   -->
 </a>
 <h3>Constructor Detail</h3>
 <a name="Csv2DocxConverter--">
-<!--   -->
 </a>
-<ul class="blockListLast">
-<li class="blockList">
 <h4>Csv2DocxConverter</h4>
 <pre>public&nbsp;Csv2DocxConverter()</pre>
-</li>
-</ul>
-</li>
-</ul>
 <!-- ============ METHOD DETAIL ========== -->
 <ul class="blockList">
 <li class="blockList"><a name="method.detail">
