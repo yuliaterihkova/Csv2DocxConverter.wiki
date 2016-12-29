@@ -1,5 +1,5 @@
 <style>
-ul.inheritance li {
+ul, li {
     display: inline;
     list-style: none;
 }
