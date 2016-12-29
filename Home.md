@@ -1,7 +1,6 @@
 <h1 title="Package" class="title">Package&nbsp;csv2docxconverter</h1>
 <div class="contentContainer">
 <table class="typeSummary" border="0" cellpadding="3" cellspacing="0" summary="Class Summary table, listing classes, and an explanation">
-<caption><span>Class Summary</span><span class="tabEnd">&nbsp;</span></caption>
 <tbody><tr>
 <th class="colFirst" scope="col">Class</th>
 <th class="colLast" scope="col">Description</th>
