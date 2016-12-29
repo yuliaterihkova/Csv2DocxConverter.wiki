@@ -1,15 +1,7 @@
 <div class="contentContainer">
-java.lang.Object -> csv2docxconverter.Csv2DocxConverter</li>
-<div class="description">
-<ul class="blockList">
-<li class="blockList">
-<hr>
-<br>
 <pre>public class <span class="typeNameLabel">Csv2DocxConverter</span>
 extends java.lang.Object</pre>
 <div class="block">Class encapsulating application entry point</div>
-</li>
-</ul>
 </div>
 <div class="summary">
 <ul class="blockList">
