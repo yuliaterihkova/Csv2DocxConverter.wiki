@@ -31,9 +31,6 @@ extends java.lang.Object</pre>
 <code>clone, equals, finalize, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait</code>
 </div>
 <div class="details">
-<ul class="blockList">
-<li class="blockList">
-<li class="blockList"><a name="constructor.detail">
 <!--   -->
 </a>
 <h3>Constructor Detail</h3>
@@ -41,17 +38,12 @@ extends java.lang.Object</pre>
 </a>
 <h4>Csv2DocxConverter</h4>
 <pre>public&nbsp;Csv2DocxConverter()</pre>
-<!-- ============ METHOD DETAIL ========== -->
-<ul class="blockList">
-<li class="blockList"><a name="method.detail">
 <!--   -->
 </a>
 <h3>Method Detail</h3>
 <a name="main-java.lang.String:A-">
 <!--   -->
 </a>
-<ul class="blockListLast">
-<li class="blockList">
 <h4>main</h4>
 <pre>public static&nbsp;void&nbsp;main(java.lang.String[]&nbsp;args)</pre>
 <div class="block">Application entry point</div>
@@ -59,11 +51,5 @@ extends java.lang.Object</pre>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>args</code> - the command line arguments</dd>
 </dl>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
 </div>
 </div>
