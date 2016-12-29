@@ -1,4 +1,3 @@
-<body>
 <script type="text/javascript"><!--
     try {
         if (location.href.indexOf('is-external=true') == -1) {
@@ -9,9 +8,6 @@
     }
 //-->
 </script>
-<noscript>
-&lt;div&gt;JavaScript is disabled on your browser.&lt;/div&gt;
-</noscript>
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="topNav"><a name="navbar.top">
 <!--   -->
