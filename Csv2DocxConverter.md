@@ -1,19 +1,5 @@
-<style>
-ul, li {
-    display: inline;
-    list-style: none;
-}
-</style>
-
 <div class="contentContainer">
-<ul class="inheritance">
-<li>java.lang.Object</li>
-<li>
-<ul class="inheritance">
-<li>csv2docxconverter.Csv2DocxConverter</li>
-</ul>
-</li>
-</ul>
+java.lang.Object -> csv2docxconverter.Csv2DocxConverter</li>
 <div class="description">
 <ul class="blockList">
 <li class="blockList">
