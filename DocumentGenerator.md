@@ -1,7 +1,5 @@
 <div class="contentContainer">
 <div class="description">
-<hr>
-<br>
 <pre>public class <span class="typeNameLabel">DocumentGenerator</span>
 extends java.lang.Object</pre>
 <div class="block">Class encapsulating DocX file generation logic</div>
