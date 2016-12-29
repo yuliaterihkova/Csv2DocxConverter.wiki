@@ -7,10 +7,6 @@
 <pre>public class <span class="typeNameLabel">MainForm</span>
 extends javax.swing.JFrame</pre>
 <div class="block">Class encapsulating Main form generation and event handling logic</div>
-<dl>
-<dt><span class="seeLabel">See Also:</span></dt>
-<dd><a href="../serialized-form.html#csv2docxconverter.MainForm">Serialized Form</a></dd>
-</dl>
 </div>
 <div class="summary">
 </a>
