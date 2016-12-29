@@ -1,5 +1,4 @@
 <h1 title="Package" class="title">Package&nbsp;csv2docxconverter</h1>
-</div>
 <div class="contentContainer">
 <ul class="blockList">
 <li class="blockList">
